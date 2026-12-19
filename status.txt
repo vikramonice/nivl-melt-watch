@@ -1,0 +1,6 @@
+Nivl Melt Watch 2026-12-19 13:16 UTC
+A Grounding-line crossing: AMSR 2026-12-17 5/5 cells wet, first wet 2026-12-10; S1 2026-12-16 -1.6 dB
+B Blue-ice ponds before Maitri: AMSR 2026-12-17 2/6 cells wet, first wet 2026-12-12; S1 2026-12-16 -0.6 dB
+C Grounding zone near the crossing: AMSR 2026-12-17 3/3 cells wet, first wet 2026-12-10; S1 2026-12-16 -1.6 dB
+Maitri to 2026-12-19: warm days 26, warm run 12, PDD 21.6, last snow/drift 2026-12-19
+Novolazarevskaya to 2026-12-19: warm days 19, warm run 0, PDD 5.9, last snow/drift 2026-12-19
